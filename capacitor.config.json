@@ -1,0 +1,13 @@
+{
+  "appId": "com.aqsaat.manager",
+  "appName": "إدارة الأقساط",
+  "webDir": "dist",
+  "backgroundColor": "#f1f5f9",
+  "android": {
+    "backgroundColor": "#0f766e",
+    "allowMixedContent": false
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "تطبيق إدارة الأقساط",
+  "description": "نظام متكامل لإدارة عقود البيع بالتقسيط، متابعة العملاء والاستحقاقات المتأخرة، تسجيل الدفعات وإصدار إيصالات القبض وكشوفات الحساب والنسخ الاحتياطي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
